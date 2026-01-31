@@ -1,0 +1,29 @@
+{
+  "name": "singlish-sinhala-translator-automation",
+  "version": "1.0.0",
+  "description": "Automated testing suite for Singlish to Sinhala translator using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:positive": "playwright test tests/positive-functional.spec.js",
+    "test:negative": "playwright test tests/negative-functional.spec.js",
+    "test:ui-tests": "playwright test tests/ui-tests.spec.js"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "singlish",
+    "sinhala",
+    "translator"
+  ],
+  "author": "IT23669130",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

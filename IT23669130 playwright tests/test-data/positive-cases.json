@@ -1,0 +1,194 @@
+[
+  {
+    "id": "Pos_Fun_001",
+    "name": "Simple present tense sentence conversion",
+    "input": "mama gedhara yanavaa.",
+    "expected": "මම ගෙදර යනවා.",
+    "category": "Daily language usage",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_002",
+    "name": "Simple sentence with need expression",
+    "input": "mata bath oonee.",
+    "expected": "මට බත් ඕනී.",
+    "category": "Daily language usage",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_003",
+    "name": "Compound sentence with conjunction",
+    "input": "mama gedhara yanavaa, haebaeyi vahina nisaa dhaenma yannee naee.",
+    "expected": "මම ගෙදර යනවා, හැබැයි වහින නිසා දැන්ම යන්නේ නෑ.",
+    "category": "Compound sentence",
+    "length": "M"
+  },
+  {
+    "id": "Pos_Fun_004",
+    "name": "Compound sentence with multiple actions",
+    "input": "api kaeema kanna yanavaa saha passe chithrapatayakuth balanavaa.",
+    "expected": "අපි කෑම කන්න යනවා සහ පස්සේ චිත්‍රපටයකුත් බලනවා.",
+    "category": "Compound sentence",
+    "length": "M"
+  },
+  {
+    "id": "Pos_Fun_005",
+    "name": "Complex sentence with conditional clause",
+    "input": "oya enavaanam mama balan innavaa.",
+    "expected": "ඔයා එනවානම් මම බලන් ඉන්නවා.",
+    "category": "Complex sentence",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_006",
+    "name": "Complex sentence with weather condition",
+    "input": "vaessa unath api yanna epaeyi.",
+    "expected": "වැස්ස උනත් අපි යන්න එපැයි.",
+    "category": "Complex sentence",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_007",
+    "name": "Complex sentence with cause-effect",
+    "input": "mama sunaQQgu vunee maarga thadhabadhaya nisaa.",
+    "expected": "මම සුනංගු වුනේ මාර්ග තදබදය නිසා.",
+    "category": "Complex sentence",
+    "length": "M"
+  },
+  {
+    "id": "Pos_Fun_008",
+    "name": "Interrogative sentence - greeting question",
+    "input": "oyaata kohomadha?",
+    "expected": "ඔයාට කොහොමද?",
+    "category": "Interrogative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_009",
+    "name": "Interrogative sentence with time reference",
+    "input": "oyaa kavadhdha enna hithan inne?",
+    "expected": "ඔයා කවද්ද එන්න හිතන් ඉන්නේ?",
+    "category": "Interrogative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_010",
+    "name": "Interrogative about action correctness",
+    "input": "meeka hariyata vaeda karanavaadha?",
+    "expected": "මේක හරියට වැඩ කරනවාද?",
+    "category": "Interrogative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_011",
+    "name": "Imperative sentence - immediate command",
+    "input": "vahaama enna.",
+    "expected": "වහාම එන්න.",
+    "category": "Imperative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_012",
+    "name": "Imperative sentence - urgency command",
+    "input": "issarahata yanna.",
+    "expected": "ඉස්සරහට යන්න.",
+    "category": "Imperative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_013",
+    "name": "Imperative sentence - request to speak",
+    "input": "mata kiyanna.",
+    "expected": "මට කියන්න.",
+    "category": "Imperative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_014",
+    "name": "Imperative sentence - giving command",
+    "input": "eeka dhenna.",
+    "expected": "ඒක දෙන්න.",
+    "category": "Imperative",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_015",
+    "name": "Positive statement in present tense",
+    "input": "mama ehema karanavaa.",
+    "expected": "මම එහෙම කරනවා.",
+    "category": "Positive statement",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_016",
+    "name": "Positive statement with future action",
+    "input": "api heta enavaa.",
+    "expected": "අපි හෙට එනවා.",
+    "category": "Positive statement",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_017",
+    "name": "Positive statement with second person",
+    "input": "oyaa eeka hariyata kiyavalaa.",
+    "expected": "ඔයා ඒක හරියට කියවලා.",
+    "category": "Positive statement",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_018",
+    "name": "Negative statement refusing action",
+    "input": "mama ehema karannee naehae.",
+    "expected": "මම එහෙම කරන්නේ නැහැ.",
+    "category": "Negative statement",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_019",
+    "name": "Negative statement declining to come",
+    "input": "api heta ennee naehae.",
+    "expected": "අපි හෙට එන්නේ නැහැ.",
+    "category": "Negative statement",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_020",
+    "name": "Negative statement with second person",
+    "input": "oyaa eeka hariyata kiyavalaa naehae.",
+    "expected": "ඔයා ඒක හරියට කියවලා නැහැ.",
+    "category": "Negative statement",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_021",
+    "name": "Traditional greeting conversion",
+    "input": "aayuboovan!",
+    "expected": "ආයුබෝවන්!",
+    "category": "Greetings",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_022",
+    "name": "Morning greeting conversion",
+    "input": "suba udhaeesanak!",
+    "expected": "සුබ උදෑසනක්!",
+    "category": "Greetings",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_023",
+    "name": "Informal greeting question",
+    "input": "kohomadha oyaata?",
+    "expected": "කොහොමද ඔයාට?",
+    "category": "Greetings",
+    "length": "S"
+  },
+  {
+    "id": "Pos_Fun_024",
+    "name": "Polite request for help",
+    "input": "mata udhavvak karanna puLuvandha?",
+    "expected": "මට උදව්වක් කරන්න පුළුවන්ද?",
+    "category": "Request",
+    "length": "S"
+  }
+]

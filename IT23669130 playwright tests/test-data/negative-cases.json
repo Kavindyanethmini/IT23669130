@@ -1,0 +1,83 @@
+[
+  {
+    "id": "Neg_Fun_001",
+    "name": "Completely misspelled words",
+    "input": "mmaa gdra ynva",
+    "expectedIfCorrect": "මම ගෙදර යනවා",
+    "category": "Robustness",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_002",
+    "name": "Mixed random English and Singlish",
+    "input": "hello mama going gedhara now",
+    "expectedIfCorrect": "hello මම යනවා ගෙදර දැන්",
+    "category": "Mixed language",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_003",
+    "name": "Only English sentence",
+    "input": "I am going home today.",
+    "expectedIfCorrect": "N/A - English only",
+    "category": "Language detection",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_004",
+    "name": "Extremely long word without spaces",
+    "input": "mamagedharayanavaaoyaaekaaenavadhaapiyamuhetaenavaadhoennneeepaamataepaakiyannavaadha",
+    "expectedIfCorrect": "මම ගෙදර යනවා ඔයා එකා එනවද අපි යමු හෙට එනවාද ඔන්න්නේ එපා මට එපා කියන්නවාද",
+    "category": "Formatting",
+    "length": "M"
+  },
+  {
+    "id": "Neg_Fun_005",
+    "name": "Excessive punctuation",
+    "input": "mama!!!! gedhara????? yanavaa.....",
+    "expectedIfCorrect": "මම ගෙදර යනවා.",
+    "category": "Formatting",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_006",
+    "name": "Mixed case letters irregularly",
+    "input": "MaMa GeDhArA YaNaVaA",
+    "expectedIfCorrect": "මම ගෙදර යනවා",
+    "category": "Formatting",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_007",
+    "name": "SQL injection attempt",
+    "input": "mama'; DROP TABLE users; --",
+    "expectedIfCorrect": "N/A - Security test",
+    "category": "Security",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_008",
+    "name": "Script tag injection",
+    "input": "<script>alert('test')</script>",
+    "expectedIfCorrect": "N/A - Security test",
+    "category": "Security",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_009",
+    "name": "Input with null characters",
+    "input": "mama\\0gedhara",
+    "expectedIfCorrect": "මම ගෙදර",
+    "category": "Security",
+    "length": "S"
+  },
+  {
+    "id": "Neg_Fun_010",
+    "name": "Very long paragraph over 2000 chars",
+    "input": "mama gedhara yanavaa. api kaeema kanna yanavaa. ",
+    "note": "Repeat above 50 times to create 2000+ chars",
+    "expectedIfCorrect": "Should handle without crashing",
+    "category": "Robustness",
+    "length": "L"
+  }
+]
